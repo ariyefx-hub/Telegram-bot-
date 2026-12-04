@@ -22,7 +22,7 @@ from telegram.ext import (
 )
 
 # ============ SETTINGS ============
-BOT_TOKEN = "8876732308:AAE00O1DV4-zD4bAlYISRYP1Mz2gL74MHYA"  # get a new one from @BotFather with /revoke
+BOT_TOKEN = ""  # get a new one from @BotFather with /revoke
 ADMIN_IDS = [7033391666]
 
 WELCOME_TEXT = (
